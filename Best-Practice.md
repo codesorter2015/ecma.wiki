@@ -1,0 +1,1 @@
+* Declare your variables at the top of their respective scopes. This will provide cleaner code and help avoid undefined variables.
